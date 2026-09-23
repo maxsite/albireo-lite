@@ -36,6 +36,9 @@ $files = [];
 
 $db = getDB('filesinfo', true);
 
+// если базы filesinfo нет, выходим
+if (!$db) return;
+
 if (!$files and $categorys) {
     $categorys = strExplode($categorys);
     

@@ -21,7 +21,7 @@ $class2 = $fields ? 'b-shadow-field' : '';
             <div class=""><?= $description ?></div>
 
             <hr class="bor-gray700 dotted w600px-max mar20-t">
-            <?= arrayFormat(getConfigFile(CONFIG_DIR . 'links-footer.php'), '<a class="mar15-r text-nowrap %icon%" href="%url%">%name%</a>'); ?>
+            <?= arrayFormat(getConfigFile(CONFIG_DIR . 'links-footer.php'), '<a class="mar15-r text-nowrap %icon%" href="%url%">%name%</a> '); ?>
 
             <div class="mar20-t t80 t-primary300">
                 <a class="mar15-r bi-stars" href="https://maxsite.org/albireo"><?= lang('Powered by Albireo CMS') ?></a>

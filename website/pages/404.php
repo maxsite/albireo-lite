@@ -6,8 +6,8 @@ slug: 404
 head-meta[robots]: noindex
 sitemap: -
 other-pages: -
-stat: -
 comments: -
+stat.page: -
 
 **/
 

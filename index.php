@@ -1,4 +1,5 @@
 <?php
+
 /**
  * (c) Albireo CMS, https://maxsite.org/albireo, 2020-2026
  */
@@ -88,12 +89,16 @@ Albireo CMS предоставляет функциональность в ра�
 */
 
 // признак, что это запуск из корня сайта
-define('RUN_IS_ROOT', true); 
+define('RUN_IS_ROOT', true);
 
 // имя каталога web-сайта
-define('FRONT_NAME', 'website'); 
+define('FRONT_NAME', 'website');
 
 // запуск сайта
-require FRONT_NAME . DIRECTORY_SEPARATOR . 'index.php';
+if (file_exists(FRONT_NAME . '/index.php')) {
+    require FRONT_NAME . '/index.php';
+} else {
+    exit('Incorrect front name... See index.php');
+}
 
 # end of file

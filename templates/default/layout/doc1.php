@@ -34,7 +34,7 @@ templateModules('headers'); // шапки
 
     <section class="<?= $_options['article'] ?>"><?php require __DIR__ . '/_content.php' ?></section>
 </section>
-<!-- nosimple -->
+
 <style>
 html {scroll-behavior: smooth;}
 
@@ -70,7 +70,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 </script>
-<!-- /nosimple -->
 
 <?php
     templateModules('footers'); // подвалы

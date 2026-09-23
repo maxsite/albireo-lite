@@ -1,9 +1,7 @@
 :root {
     --primary-hue: 48deg;
-    --primary-sat: 88%;
+    --primary-sat: 80%;
     
-    --link-color: var(--primary600);
-    --link-hover-color: var(--primary700);
-    
-    --blockquote-color: var(--primary600);
+    --primary-hue-dark: 48deg;
+    --primary-sat-dark: 70%;
 }

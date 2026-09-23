@@ -229,3 +229,57 @@ document.addEventListener('alpine:init', () => {
         }
     });
 });
+
+/**
+ * Работа с файлами cookie (на основе learn.javascript.ru)
+ */
+/**
+ * Получить значение куки по имени
+ * @param {string} name - Имя куки
+ * @returns {string|undefined} Значение куки или undefined, если её нет
+ */
+function getCookie(name) {
+    let matches = document.cookie.match(new RegExp(
+        "(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"
+    ));
+    return matches ? decodeURIComponent(matches[1]) : undefined;
+}
+
+/**
+ * Установить куку
+ * @param {string} name - Имя куки
+ * @param {string} value - Значение куки
+ * @param {Object} [options={}] - Дополнительные параметры (expires, path, domain, secure, samesite)
+ */
+function setCookie(name, value, options = {}) {
+    options = {
+        path: '/',
+        ...options
+    };
+
+    if (options.expires instanceof Date) {
+        options.expires = options.expires.toUTCString();
+    }
+
+    let updatedCookie = encodeURIComponent(name) + "=" + encodeURIComponent(value);
+
+    for (let optionKey in options) {
+        updatedCookie += "; " + optionKey;
+        let optionValue = options[optionKey];
+        if (optionValue !== true) {
+            updatedCookie += "=" + optionValue;
+        }
+    }
+
+    document.cookie = updatedCookie;
+}
+
+/**
+ * Удалить куку по имени
+ * @param {string} name - Имя куки
+ */
+function deleteCookie(name) {
+    setCookie(name, "", {
+        'max-age': -1
+    });
+}

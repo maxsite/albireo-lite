@@ -26,8 +26,12 @@ $excludeFiles = [];
 
 ///////////////////////////////////////////////////////////////////////////////
 
-if (!$secretKey) exit('Secret Key not Found...');
-if (!isset($_GET[$secretKey])) exit('Access denied!');
+if (!$secretKey) {
+    exit('Secret Key not Found...');
+}
+if (!isset($_GET[$secretKey])) {
+    exit('Access denied!');
+}
 
 // имя файла содержит метку времени и случайный набор символов
 $archiveName = 'site-' . date('Y-m-d-H-i-s_') . substr(md5(random_bytes(8)), 0, 8) . '.zip';
@@ -49,7 +53,7 @@ foreach ($directoriesToAdd as $dir) {
 // Добавляем в архив указанные файлы из корня
 foreach ($filesToAdd as $file) {
     $fullPath = __DIR__ . '/' . $file;
-    
+
     if (file_exists($fullPath) && is_file($fullPath)) {
         if (!in_array($file, $excludeFiles)) {
             $zip->addFile($fullPath, $file);
@@ -62,14 +66,17 @@ $zip->close();
 echo "<p>Archive created: <a href='$archiveName'>$archiveName</a></p><p>Storing the zip file on the server is not secure. Delete it after downloading.</p>";
 
 // Функция добавления файлов и папок
-function addToZip($path, $basePath, &$zip, $excludeDirs, $excludeFiles) {
+function addToZip($path, $basePath, &$zip, $excludeDirs, $excludeFiles)
+{
     $files = new RecursiveIteratorIterator(
         new RecursiveDirectoryIterator($path),
         RecursiveIteratorIterator::LEAVES_ONLY
     );
 
     foreach ($files as $file) {
-        if ($file->isDir()) continue;
+        if ($file->isDir()) {
+            continue;
+        }
 
         $filePath = $file->getRealPath();
         $relativePath = ltrim(str_replace($basePath, '', $filePath), DIRECTORY_SEPARATOR);
@@ -85,7 +92,9 @@ function addToZip($path, $basePath, &$zip, $excludeDirs, $excludeFiles) {
             }
         }
 
-        if (in_array($relativePath, $excludeFiles)) $excluded = true;
+        if (in_array($relativePath, $excludeFiles)) {
+            $excluded = true;
+        }
 
         if (!$excluded) {
             $zip->addFile($filePath, $relativePath);

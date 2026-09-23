@@ -6,11 +6,10 @@ description: <?= getConfig('siteDescription') ?>
 slug: /
 pagination-format: [NBSP] - <?= lang('page') ?> %d
 
-# не используем type: system, поскольку нужно включить stat: + (как он по умолчанию определён)
+# не используем type: system
 comments: -
 other-pages: -
-
-stat.page: -
+stat.page: +
 
 **/
 

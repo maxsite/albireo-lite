@@ -58,6 +58,9 @@ $np['next_file'] = $np['next_title'] = $np['next_url'] = $np['next_image'] = '';
 // найти файлы с указанными slug
 $db = getDB('filesinfo', true);
 
+// если базы filesinfo нет, выходим
+if (!$db) return;
+
 $rows = \Pdo\PdoQuery::fetchAll($db, "SELECT file, title, header, page_url, image_large FROM file_info WHERE slug = :slug AND type = :type AND draft = 0;", [':slug' => $next, ':type' => 'blog']);
 
 if ($rows) {

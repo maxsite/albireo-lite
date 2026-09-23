@@ -7,14 +7,17 @@ $logoSizeW = getPageData('headers.logo.width', 120);
 $logoSizeH = getPageData('headers.logo.height', 120);
 $menu = checkStr(getPageData('menu', true)) === true;
 
+// фоновое изображение
+$backgroundImage = getPageData('headers.backgroundImage', UPLOADS_URL . 'shine/1.webp');
+$backgroundImageCSS = getPageData('headers.backgroundImage.css', 'bg-size-cover bg-no-repeat bg-position-x-center bg-position-y-top'); 
+
 // меняем цвет фона контейнера меню для разметки с полями
-// $fields = getVal('layout.fields', false);
 $fields = getVal('layout.fields', false);
 
 $class1 = $fields ? 'body-bg' : 'b-shadow dark:b-shadow6 bg-primary650 dark:bg-primary850';
 
 ?>
-<div class="layout-center-wrap <?= $class1 ?>"><div class="layout-wrap pad20-t pad10-b flex flex-wrap-tablet flex-vcenter b-shadow-field bg-primary650 dark:bg-primary850" style="background-image: url(<?= UPLOADS_URL ?>header/shine_046.webp); background-position: top center; background-repeat: no-repeat;">
+<div class="layout-center-wrap <?= $class1 ?>"><div class="layout-wrap pad30-t pad20-b flex flex-wrap-tablet flex-vcenter b-shadow-field bg-primary650 dark:bg-primary850 <?= $backgroundImageCSS ?>" style="background-image: url(<?= $backgroundImage ?>)">
         <div class="flex-grow5 flex flex-jc-center flex-vcenter t-center-tablet flex-wrap-tablet">
         <div class="flex-grow0"><?php if ($logo) : ?><img class="pad25-r pad0-tablet" src="<?= $logo ?>" width="<?= $logoSizeW ?>" height="<?= $logoSizeH ?>" alt=""><?php endif ?></div>
         <div class="flex-grow5 pad10-t-tablet">

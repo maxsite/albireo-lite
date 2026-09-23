@@ -7,7 +7,7 @@
 if ($snippets = getKeysPageData('snippet.head', '')) {
     foreach ($snippets as $s => $on) {
         if (checkStr($on) === true) {
-            echo snippet($s);
+            snippet($s);
         }
     }
 }

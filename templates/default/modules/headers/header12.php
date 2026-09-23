@@ -7,7 +7,7 @@ $subtitle = getPageData('headers.subtitle', '');
 $menu = checkStr(getPageData('menu', true)) === true;
 
 // режим отображения зависит от поля header12.full
-// еслм его нет, то смотрим главную страницу — на ней full
+// если его нет, то смотрим главную страницу — на ней full
 $mode = checkStr(getPageData('header12.full', null)); // null or true or false
 $full = is_null($mode) ? (CURRENT_URL['url'] === '') : $mode;
 

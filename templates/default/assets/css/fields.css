@@ -1,11 +1,15 @@
 /*! @layout.fields */
 
 :root {
-    --body-bg: var(--gray150);
+    --body-bg: var(--gray100);
     --layout-wrap-padding: 30px;
     --b-shadow-field-width: 5px;
     --b-shadow-field-color: var(--gray400);
     --container-content-bg: white;
+    
+    --body-color: color-mix(in hsl, var(--primary500) 60%, contrast-color(var(--body-bg)));
+    --link-color: color-mix(in hsl, var(--primary500) 100%, contrast-color(var(--body-bg)));
+    --link-hover-color: color-mix(in hsl, var(--primary500) 80%, contrast-color(var(--body-bg)));
 }
 
 p a {
@@ -76,15 +80,11 @@ p a:hover {
 }
 
 .dark {
+    --body-bg: var(--primary800);
+    
     --container-content-bg: var(--primary900);
     --b-shadow-field-color: var(--primary800);
-    
-    --body-bg: var(--primary800);
-    --body-color: var(--primary300);
-    
-    --link-color: var(--primary500);
-    --link-hover-color: var(--primary600);
-    
+
     --form-input-background: var(--primary900);
     --form-input-color: var(--primary200);
     --form-input-border: 1px solid var(--primary750);

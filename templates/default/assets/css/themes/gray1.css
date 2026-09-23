@@ -2,6 +2,6 @@
     --primary-hue: 210deg;
     --primary-sat: 7%;
     
-    --link-color: var(--primary400);
-    --link-hover-color: var(--primary500);
+    --primary-hue-dark: 210deg;
+    --primary-sat-dark: 7%;
 }

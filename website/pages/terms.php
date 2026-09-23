@@ -23,7 +23,8 @@ lang.pl[description]: Warunki użytkowania i prawa autorskie
 
 ?>
 
-<!-- nosimple --><svg viewBox="0 0 800 130" xmlns="http://www.w3.org/2000/svg"> <style> @namespace svg url(http://www.w3.org/2000/svg); svg { font-family: Helvetica, Arial, sans-serif; text-rendering: geometricPrecision; } svg|a:link, svg|a:visited { cursor: pointer; } .flag-blue { fill: #0056b3; } .flag-yellow { fill: #ffd700; } .message { fill: white; font-size: 18px; } .call { fill: black; font-size: 22px; } .arrow { font-size: 14px; } </style> <defs> <clipPath id="round-corners"><rect width="100%" height="100%" rx="3" /></clipPath> </defs> <a href="https://stand-with-ukraine.pp.ua" target="_blank"> <g clip-path="url(#round-corners)"> <rect x="0" y="0" width="100%" height="100%" class="flag-yellow"/> <rect x="0" y="0" width="100%" height="90px" class="flag-blue"/> </g> <text x="0" y="25" class="message"> <tspan x="30" dy="0.8em">Russia invaded Ukraine, killing tens of thousands of civilians and displacing millions more.</tspan> <tspan x="30" dy="1.2em">It's a genocide. Please help us defend freedom, democracy and Ukraine's right to exist.</tspan> </text> <text x="50%" y="86%" dominant-baseline="middle" text-anchor="middle" class="call">Help Ukraine Now <tspan dominant-baseline="middle" class="arrow">➔</tspan> </text> </a> </svg><!-- /nosimple -->
+
+<!-- nosimple --><div class="mar20-tb"><svg viewBox="0 0 800 130" xmlns="http://www.w3.org/2000/svg"> <style> @namespace svg url(http://www.w3.org/2000/svg); svg { font-family: Helvetica, Arial, sans-serif; text-rendering: geometricPrecision; } svg|a:link, svg|a:visited { cursor: pointer; } .flag-blue { fill: #0056b3; } .flag-yellow { fill: #ffd700; } .message { fill: white; font-size: 18px; } .call { fill: black; font-size: 22px; } .arrow { font-size: 14px; } </style> <defs> <clipPath id="round-corners"><rect width="100%" height="100%" rx="3" /></clipPath> </defs> <a href="https://stand-with-ukraine.pp.ua" target="_blank"> <g clip-path="url(#round-corners)"> <rect x="0" y="0" width="100%" height="100%" class="flag-yellow"/> <rect x="0" y="0" width="100%" height="90px" class="flag-blue"/> </g> <text x="0" y="25" class="message"> <tspan x="30" dy="0.8em">Russia invaded Ukraine, killing tens of thousands of civilians and displacing millions more.</tspan> <tspan x="30" dy="1.2em">It's a genocide. Please help us defend freedom, democracy and Ukraine's right to exist.</tspan> </text> <text x="50%" y="86%" dominant-baseline="middle" text-anchor="middle" class="call">Help Ukraine Now <tspan dominant-baseline="middle" class="arrow">➔</tspan></text></a></svg></div><!-- /nosimple -->
 
 <?php if (getPageData('user-lang') == 'uk') : ?>
 
@@ -45,7 +46,7 @@ h1 Умови використання та копірайти
 
 ---
 
-Наш сайт використовує cookies. Це технічна потреба. За потреби ви можете працювати з сайтом у режимі анонімного перегляду браузера.
+Наш сайт використовує файли cookie. Деякі з них потрібні просто для того, щоб сайт працював — наприклад, щоб ви могли безпечно увійти у свій акаунт. Інші файли, як-от Google Analytics, допомагають нам збирати загальну анонімну статистику, щоб робити сайт зручнішим. Ми підключаємо аналітику лише тоді, коли ви даєте на це згоду. За бажанням ви завжди можете вимкнути або налаштувати cookies прямо в налаштуваннях свого браузера.
 
 ---
 
@@ -76,7 +77,7 @@ Subject to **mandatory compliance** with the following conditions:
 
 ---
 
-Our website uses cookies. This is a technical necessity. If necessary, you can work with the site in anonymous browser browsing mode.
+Our website uses cookies. Some of them are needed just to make the site work — for example, so you can securely log into your account. Others, like Google Analytics, help us collect anonymous, aggregated statistics to make the site more user-friendly. We only load these analytical cookies if you give your consent. If you’d like, you can always disable or manage cookies directly in your browser settings.
 
 ---
 
@@ -106,7 +107,7 @@ Bei **zwingender Einhaltung** folgender Bedingungen:
 
 ---
 
-Unsere Website verwendet Cookies. Dies ist eine technische Notwendigkeit. Bei Bedarf können Sie die Website im anonymen Browsermodus nutzen.
+Unsere Website verwendet Cookies. Einige davon werden einfach benötigt, damit die Website funktioniert – zum Beispiel, damit Sie sich sicher in Ihr Konto einloggen können. Andere Cookies, wie Google Analytics, helfen uns dabei, allgemeine, anonyme Statistiken zu sammeln, um die Website benutzerfreundlicher zu gestalten. Wir aktivieren diese Analysetools erst, wenn Sie Ihre Zustimmung geben. Wenn Sie möchten, können Sie Cookies jederzeit direkt in Ihren Browsereinstellungen deaktivieren oder anpassen.
 
 ---
 
@@ -135,7 +136,7 @@ Przy **obowiązkowym przestrzeganiu** następujących warunków:
 
 ---
 
-Nasza strona wykorzystuje cookies. Jest to konieczność techniczna. W razie potrzeby możesz korzystać ze strony w trybie przeglądania anonimowego w przeglądarce.
+Nasza strona korzysta z plików cookie. Niektóre z nich są potrzebne tylko po to, by strona działała — na przykład do bezpiecznego logowania się na konto. Inne pliki, takie jak Google Analytics, pomagają nam zbierać ogólne, anonimowe statystyki, aby ułatwić korzystanie ze strony. Analitykę włączamy tylko wtedy, gdy wyrazisz na to zgodę. Jeśli chcesz, zawsze możesz wyłączyć lub dostosować pliki cookie bezpośrednio w ustawieniach swojej przeglądarki.
 
 ---
 
@@ -164,7 +165,7 @@ h1 Условия использования и копирайты
 
 ---
 
-Наш сайт использует cookies. Это техническая необходимость. При желании вы можете работать с сайтом в режиме анонимного просмотра браузера.
+Наш сайт использует файлы cookie. Некоторые из них нужны просто для того, чтобы сайт работал — например, чтобы вы могли безопасно войти в свой аккаунт. Другие файлы, такие как Google Analytics, помогают нам собирать общую анонимную статистику, чтобы делать сайт удобнее. Мы подключаем аналитику только тогда, когда вы даете на это согласие. При желании вы всегда можете отключить или настроить cookies прямо в настройках своего браузера.
 
 ---
 

@@ -2,7 +2,7 @@
     --primary-hue: 31deg;
     --primary-sat: 75%;
 
-    --link-color: var(--primary500);
-    --link-hover-color: var(--primary600);
+    --primary-hue-dark: 31deg;
+    --primary-sat-dark: 65%;
 }
 

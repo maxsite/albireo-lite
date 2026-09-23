@@ -6,7 +6,7 @@
 if ($snippets = getKeysPageData('snippet.lazy', '')) {
     foreach ($snippets as $s => $on) {
         if (checkStr($on) === true) {
-            echo snippet($s);
+            snippet($s);
         }
     }
 }
