@@ -33,6 +33,8 @@ if ($timeRead < 1) $time = 1;
 
 ?>
 <!-- nosimple -->
+
+<div class="t-gray500 dark:t-primary200 t90 mar20-b">
 {@check $draft}   
     <span title="{@lang Publication status}" class="pad3 pad10-rl rounded t-red100 bg-red700 mar10-r"><i class="bi-bell-slash-fill"></i>Draft</span>
 {@endcheck}
@@ -77,4 +79,6 @@ if ($timeRead < 1) $time = 1;
         ?}
     </select>
 {@endempty}
+
+</div>
 <!-- /nosimple -->

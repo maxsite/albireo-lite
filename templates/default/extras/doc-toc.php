@@ -5,10 +5,10 @@ doc-toc.header: <h4>Навигация по статье</h4>
 ?>
 <nav class="toc-container pos-sticky pos10-t" style="height: fit-content;"><?= getPageData('doc-toc.header') ?><ol id="toc" class="bor1 bor-dotted-l bor-primary500 pad20-b"></ol></nav>
 <style>
-#toc a.indent-h3 {margin-left: 20px;}
-#toc a.indent-h4 {margin-left: 30px;}
-#toc a.indent-h5 {margin-left: 40px;}
-#toc a.indent-h6 {margin-left: 50px;}
+#toc li:has(> a.indent-h3) {margin-left: 20px;}
+#toc li:has(> a.indent-h4) {margin-left: 30px;}
+#toc li:has(> a.indent-h5) {margin-left: 40px;}
+#toc li:has(> a.indent-h6) {margin-left: 50px;}
 #toc a.active {text-decoration: underline;}
 h2, h3, h4, h5, h6 {scroll-margin-top: 2rem;}
 </style>

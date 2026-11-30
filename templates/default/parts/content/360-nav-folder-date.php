@@ -40,6 +40,6 @@ $np['next_url'] = $nav['next']['page_url'] ?? '';
 $np['next_title'] = choiceKeyStr($nav['next'], 'header', 'title') ?? '';
 
 
-echo tpl(data: $np, tpl: TPL_DIR . 'nav.php');
+echo tpl(data: $np, tpl: findFile('nav.php', [SERVICE_MY_DIR_TPL, TPL_DIR]));
 
 # end of file

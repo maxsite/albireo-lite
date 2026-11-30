@@ -16,6 +16,6 @@ $np = nextPrev();
 
 if (!$np) return;
 
-echo tpl(data: $np, tpl: TPL_DIR . 'nav.php');
+echo tpl(data: $np, tpl: findFile('nav.php', [SERVICE_MY_DIR_TPL, TPL_DIR]));
 
 # end of file

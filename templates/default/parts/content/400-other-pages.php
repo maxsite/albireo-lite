@@ -24,6 +24,8 @@ if ($pageData['type'] != 'blog') return; // если тип записи не б
 // если опция явно отключена
 if (checkStr(getPageData('other-pages', false)) === false) return;
 
+$limit = $pageData['other-pages.limit'] ?? 6;
+
 // сразу получим все возможные критерии поиска
 $categorys = $pageData['category'] ?? false;
 $tags = $pageData['tags'] ?? false;
@@ -87,7 +89,9 @@ if (!$files and $tags) {
 
 if ($files) {
     $header = $pageData['other-pages'] ?? '';
-    echo tpl(data: $files, tpl: TPL_DIR . 'other-pages.php', add: ['header' => $header]);
+    
+    // tpl-файл может находиться в SERVICE_MY_DIR/tpl/
+    echo tpl(data: $files, tpl: findFile('other-pages.php', [SERVICE_MY_DIR_TPL, TPL_DIR]), add: ['header' => $header]);
 }
 
 # end of file

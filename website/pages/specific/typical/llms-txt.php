@@ -15,6 +15,8 @@ parser: -
 
 $result = '# ' . getConfig('siteTitle') . LF . LF . '> ' . getConfig('siteDescription') . LF . LF;
 
+$result .= getConfig('llmsManifestus') . LF . LF;
+
 $category = categoryGetAll();
 
 // если есть рубрики, то формируем файл через них
@@ -77,7 +79,7 @@ if ($category) {
         $tags = !empty($page['tags']) ? '  tags: ' . implode(', ', strExplode($page['tags'])) . LF : '';
 
         if ($desc = choiceKey($page, 'llms', 'announce', 'description', 'title'))
-            $desc = '  ' . $desc . LF;
+            $desc = '  ' . rtrim($desc) . LF;
 
         $result .= '- [' . $title . '](' . $page['page-url'] .')' . LF . $date . $tags . $desc . LF;
     }

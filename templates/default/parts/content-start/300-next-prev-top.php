@@ -80,6 +80,6 @@ if ($rows) {
     $np['next_image'] = $rows[0]['image_large'];
 }
 
-echo tpl(data: $np, tpl: TPL_DIR . 'next-prev-top.php');
+echo tpl(data: $np, tpl: findFile('next-prev-top.php', [SERVICE_MY_DIR_TPL, TPL_DIR]));
 
 # end of file

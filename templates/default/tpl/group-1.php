@@ -24,7 +24,7 @@ image-noview: +
         <div class="w55 w100-tablet">
             <div class="">
                 {@isset $image_large}{@check! $image_noview}
-                    __ <a href="{{ $page_url }}" >{{ hThumb($image_large, wh: $image_large_size ?? '800x600', attr: ['class'=>'thumbnail w100 hover-img-gray30', 'alt'=>$title]) }}</a>
+                    __ <a href="{{ $page_url }}" >{{ hThumb($image_large, wh: $image_large_size ?? '800x600', attr: ['class'=>'thumbnail w100 hover-img-gray30 mar10-b', 'alt'=>$title]) }}</a>
                 {@endcheck}{@endisset}
 
                 h1(t150 mar10-b) <a href="{{ $page_url }}">{* $title *}</a>
